@@ -45,6 +45,8 @@ Open **Settings** to choose whether the close button exits StereoApp, minimizes 
 
 StereoApp stores window preferences and saved balances in `%LOCALAPPDATA%\StereoApp`. Diagnostic errors may appear in `%LOCALAPPDATA%\SoundStage\errors.log`. Settings and logs stay on your PC. StereoApp does not record audio or send telemetry.
 
+See [SECURITY.md](SECURITY.md) for what the app accesses and how to report a security problem.
+
 ## Troubleshooting
 
 - **An app is missing.** Start playback or run the app's speaker test so Windows opens an audio session.
